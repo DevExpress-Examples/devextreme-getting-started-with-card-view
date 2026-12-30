@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import DxCardView, { DxColumn, DxPaging, DxPager, DxSelection, DxHeaderFilter, DxSearchPanel, DxColumnChooser, DxPosition } from 'devextreme-vue/card-view';
 import { employees } from './data';
 </script>
