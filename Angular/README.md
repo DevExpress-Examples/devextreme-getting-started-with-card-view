@@ -1,4 +1,3 @@
-# AngularTest
 # Angular DevExtreme Example
 
 For more information about this example check the [Readme](../README.md).
